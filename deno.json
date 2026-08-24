@@ -1,0 +1,11 @@
+{
+  "tasks": {
+    "quicksort": "deno run --allow-read=. quicksort/script.ts"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1"
+  },
+  "compilerOptions": {
+    "lib": ["deno.ns"]
+  }
+}
